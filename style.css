@@ -3,7 +3,16 @@ body {
     font-style: normal;
     margin: 0px;
     display: flex;
+    flex-direction: column;
 }
+
+/* I'm not even sure this is needed...
+.body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+} */
 
 .header, .header-left, .header-right {
     display: flex;
@@ -16,25 +25,35 @@ body {
     font-size: 18px;
     font-weight: 800;
     align-items: center;
+    padding-left: 10%;
+}
 
+.header-right {
+    justify-content: right;
+    align-items: center;
+    padding-right: 10%;
 }
 
 ul {
+    display: flex;
+    gap: 30px;
     list-style-type: none;
 }
 
 a {
     color   : antiquewhite;
     text-decoration: none;
-}
+    }
 
 a:visited {
     color: antiquewhite;
 }
 
 a:hover {
-    color:#1f2937;
-    background-color: antiquewhite;
-    padding: 8px;
-    border-radius: 6px;
+    text-decoration: overline;
+}
+
+img {
+    width: 150px;
+    box-shadow: 5px 5px 10px 2px;
 }
