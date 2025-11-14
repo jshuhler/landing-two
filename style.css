@@ -87,13 +87,14 @@ a:hover {
     font-size: 48px;
     font-weight: 900;
     color: #faebd7;
-    /* padding: 10px 0px; */
     /* max-width: 500px; */
 }
 
 .intro-left-sub {
     font-size: 18px;
     color: #faebd79d;
+    padding: 0px 0px 10px 0px;
+
 }
 
 .intro-right {
@@ -119,6 +120,11 @@ button.intro-register:hover {
     transform: translateY(-1px);
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
 }
+
+/* button.intro-reigster:active {
+    background: antiquewhite;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+} */
 
 /* ========TILES======== */
 .tiles {
@@ -158,10 +164,10 @@ button.intro-register:hover {
 /* ========QUOTE======== */
 .quote {
     background-color: #e5e7eb;
-    display: flex;
+    display: flex; 
     flex-direction: column;
-    align-items: center;
     padding: 50px 0 50px 0;
+    align-items: center;
 }
 
 .quote-text {
@@ -169,9 +175,51 @@ button.intro-register:hover {
     font-style: italic;
     font-weight: 100;
     max-width: 50%;
+    margin: 15px;
 }
 
 .quote-author {
     font-size: 24px;
     font-weight: bold;
+    text-align: right;
+    margin-left: 25%;
+}
+
+/* ========CALL TO ACTION======== */
+.action {
+    display: flex;
+    margin: 50px 75px;
+    background-color: #3882f6;
+    padding: 25px 36px;
+    border-radius: 8px;
+    justify-content: space-evenly;
+}
+
+.text-1, .text-2 {
+    color: antiquewhite;
+}
+
+.text-1 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+button.action-signup {
+    background: antiquewhite;
+    border: 1px solid antiquewhite;
+    color: #3882f6;
+}
+
+button.action-signup:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ========FOOTER======== */
+.footer {
+    background-color: #1f2937;
+    color: antiquewhite;
+    text-align: center;
+    padding: 25px 0px;
+    font-size: small;
 }
