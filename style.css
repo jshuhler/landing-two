@@ -6,32 +6,11 @@ body {
     flex-direction: column;
 }
 
-/* I'm not even sure this is needed...
-.body {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    justify-content: center;
-} */
-
-.header, .header-left, .header-right {
-    display: flex;
-    flex: 1;
-    color:antiquewhite;
-    background-color: #1f2937;
-}
-
-.header-left {
-    font-size: 18px;
-    font-weight: 800;
-    align-items: center;
-    padding-left: 10%;
-}
-
-.header-right {
-    justify-content: right;
-    align-items: center;
-    padding-right: 10%;
+button {
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-family: "JetBrains Mono", monospace;
 }
 
 ul {
@@ -53,7 +32,146 @@ a:hover {
     text-decoration: overline;
 }
 
-img {
-    width: 150px;
+/* I'm not even sure this is needed...
+.body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+} */
+
+/* ========HEADER======== */
+
+.header, .header-left, .header-right {
+    display: flex;
+    flex: 1;
+    color:antiquewhite;
+    background-color: #1f2937;
+}
+
+.header-left {
+    font-size: 24px;
+    /* font-weight: 800; */
+    align-items: center;
+    padding-left: 10%;
+}
+
+.header-right {
+    justify-content: space-around;
+    align-items: center;
+    padding-right: 10%;
+}
+
+/* ========INTRO======== */
+
+.intro {
+    display: flex;
+    padding: 50px 10%;
+    /* I don't love the 10% here when the browser is full screen, need to handle the width of the text with a flexbox */
+    background-color: #1f2937;
+}
+
+.intro-left {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    align-items: flex-start;
+    margin: 0 50px 0 0;
+}
+
+.intro-left-hero, .intro-left-sub {
+    margin: 10px 0px;
+}
+
+.intro-left-hero {
+    font-size: 48px;
+    font-weight: 900;
+    color: #faebd7;
+    /* padding: 10px 0px; */
+    /* max-width: 500px; */
+}
+
+.intro-left-sub {
+    font-size: 18px;
+    color: #faebd79d;
+}
+
+.intro-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0 0 0 50px;
+}
+
+.intro-img {
+    width: 350px;
+    border-radius: 8px;
     box-shadow: 5px 5px 10px 2px;
+}
+
+button.intro-register {
+    background: #3882f6;
+    border: 1px solid #3882f6;
+    color: antiquewhite;
+}
+
+button.intro-register:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* ========TILES======== */
+.tiles {
+    margin: 0 0 50px 0;
+}
+
+.tiles-title {
+    display: flex;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 800;
+    margin: 50px;
+}
+.tiles-main {
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+}
+
+.pf2e, .deltagreen, .fvtt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tiles-img {
+    width: 150px;
+    border: #1f2937 solid 3px;
+    /* box-shadow: 5px 5px 10px 2px; */
+}
+
+.tiles-text {
+    text-align: center;
+    padding: 10px;
+}
+
+/* ========QUOTE======== */
+.quote {
+    background-color: #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0 50px 0;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 100;
+    max-width: 50%;
+}
+
+.quote-author {
+    font-size: 24px;
+    font-weight: bold;
 }
